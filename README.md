@@ -6,16 +6,25 @@ factory **Classic Medium Dark** theme.
 `Tokyo Night.ask` is a recolour of `Classic Medium Dark.ask`: the XML structure, schema header, alpha channels,
 blend factors and HSL tuning values are untouched — only the `Value="#…"` colour attributes changed.
 
-## Install
+## Install (macOS)
+
+> **Tested on macOS only.** Built and verified against Ableton Live 12 on macOS.
+> The install steps below have not been tested on Windows.
+
+1. Open **Finder → Applications**, right-click **Ableton Live 12**, and choose **Show Package Contents**.
+2. Navigate to `Contents/App-Resources/Themes/`.
+3. Drop `Tokyo Night.ask` into that folder.
+4. Reopen Live 12, press <kbd>Cmd</kbd> + <kbd>,</kbd> (Settings) → **Theme / Display**, and select
+   **Tokyo Night** from the Theme dropdown.
+
+If Finder refuses to copy into the bundle (for example when the app is owned by an admin account), use:
 
 ```sh
-mkdir -p ~/Music/Ableton/User\ Library/Themes
-cp "Tokyo Night.ask" ~/Music/Ableton/User\ Library/Themes/
+sudo cp "Tokyo Night.ask" "/Applications/Ableton Live 12 Suite.app/Contents/App-Resources/Themes/"
 ```
 
-Restart Live, then **Preferences → Display & Input → Theme → Tokyo Night**.
-
-(The copy is already done on this machine — quit and reopen Live.)
+> **Note:** files inside the app bundle are replaced when Ableton updates or reinstalls Live — repeat step 3
+> afterwards.
 
 ## Palette
 
